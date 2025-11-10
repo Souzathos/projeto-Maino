@@ -85,4 +85,4 @@ gem "kaminari", "~> 1.2"
 
 gem "faraday", "~> 2.14"
 
-gem "json", "~> 2.15"
+gem "json", "~> 2.16"
